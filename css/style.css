@@ -1,0 +1,18 @@
+@import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
+:root{
+    --color-fondo:#f0f4f8;
+    --color-primario:#172c49;
+    --color-secundario:#635bff;
+    --color-blanco:#ffffff;
+    --color-texto:#263238;
+    --fuente-titulo:"Montserrat",sans-serif;
+    --fuente-texto:"Poppins",sans-serif;
+}
+body{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+}
+main{
+    flex-grow: 1;
+}
